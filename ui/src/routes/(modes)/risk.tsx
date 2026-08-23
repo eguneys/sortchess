@@ -256,7 +256,7 @@ export default function Risk() {
                     You start with a stack of chips and wager on how confident you are with your submission.
                 </p>
                 <p>
-                    Grow your stack in 13 puzzles to get a high score.
+                    Grow your stack in 10 puzzles to get a high score.
                 </p>
                 <p>
                     <small>Use hints for a percentage of your wager winnings.</small>
