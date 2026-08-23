@@ -27,15 +27,28 @@ export const getRegular = async () => {
     return regular ?? []
 }
 
+export type Difficulty = 'hard' | 'normal' | 'easy'
 export type PuzzlePattern = [Advantage, Advantage, Advantage]
-export const PuzzlePatterns: PuzzlePattern[] =
-    [
+export const PuzzlePatterns: Record<Difficulty, PuzzlePattern[]> =
+{
+    hard: [
         ['equal', 'equal', 'slight_advantage'],
-        ['equal', 'slight_advantage', 'big_advantage'],
+        ['sligh-advantage', 'slight-advantage', 'equal'],
         ['slight_advantage', 'slight_advantage', 'big_advantage'],
+    ],
+    normal: [
+        ['equal', 'slight_advantage', 'big_advantage'],
         ['slight_advantage', 'big_advantage', 'winning'],
+    ],
+    easy: [
         ['equal', 'big_advantage', 'winning'],
+        ['equal', 'slight_advantage', 'winning'],
+        ['winning', 'winning', 'equal'],
+        ['winning', 'winning', 'slight-advantage'],
+        ['big-advantage', 'big-advantage', 'equal'],
+        ['big-advantage', 'big-advantage', 'slight-advantage'],
     ]
+}
 
 export type ColorPattern = [Color, Color, Color]
 export const ColorPatterns: ColorPattern[] =
@@ -49,8 +62,15 @@ export const ColorPatterns: ColorPattern[] =
         ['white', 'black', 'white'],
     ]
 
-export function pickPatterns() {
-    let puzzle_pattern = arr_pick(PuzzlePatterns)
+
+export const RandomDifficulties: Difficulty[] = [
+    'easy', 'easy', 'easy', 'easy',
+    'normal', 'normal', 'normal', 'normal', 'normal', 'normal',
+    'hard', 'hard',
+]
+
+export function pickPatterns(difficulty: Difficulty) {
+    let puzzle_pattern = arr_pick(PuzzlePatterns[difficulty])
     let color_pattern = arr_pick(ColorPatterns)
 
     // deal breaker
@@ -92,7 +112,8 @@ export function arr_shuffle<A>(array: Array<A>) {
 }
 
 export function randomPuzzlePicker(regular: { ranges: Range[], binned_evals: FenEval[][][] }) {
-    let { puzzle_pattern, color_pattern } = pickPatterns()
+    let difficulty = arr_pick(RandomDifficulties)
+    let { puzzle_pattern, color_pattern } = pickPatterns(difficulty)
     let result = puzzle_pattern.map((pattern, i) => {
         let range_index = regular.ranges.findIndex(_ => _.advantage === pattern && _.color === color_pattern[i])
 

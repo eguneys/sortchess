@@ -51,6 +51,8 @@
   }
 
   .rankings {
+    transition: background 30ms ease-in;
+
     &.correct {
       background: core.$color-correct;
     }

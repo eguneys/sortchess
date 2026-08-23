@@ -1,5 +1,6 @@
-@use "../../cl.scss";
+@use "../../media.scss";
 @use "../../core.scss";
+@use "../../cl.scss";
 
 .risk-wrapper {
   .actions {
@@ -31,6 +32,7 @@
       align-items: center;
 
       .complete-text {
+        @include media.responsive-font(14, 20);
         font-weight: bold;
       }
 

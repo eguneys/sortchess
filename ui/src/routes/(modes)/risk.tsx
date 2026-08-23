@@ -102,6 +102,7 @@ export default function Risk() {
 
     const playAgain = () => {
         setHistory([])
+        setStackChips(STARTING_STACK)
 
         setRevealed(false)
         setHintRevealed(false)
@@ -169,7 +170,7 @@ export default function Risk() {
             }
         }
 
-        return maxRun!.score
+        return maxRun?.score ?? 0
     }
 
     const runAccuracy = (run: RoundResult[]) => {
