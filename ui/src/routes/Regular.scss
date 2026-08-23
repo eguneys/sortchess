@@ -1,3 +1,4 @@
+@use "../media.scss";
 @use "../core.scss";
 @use "../cl.scss";
 
@@ -26,21 +27,23 @@
 
     .rank {
       .index {
-        font-size: 2em;
+        @include media.responsive-font(12, 40);
       }
+
       .advantage {
-        font-size: 1.1em;
+        @include media.responsive-font(13, 19);
         line-height: 1.5em;
         min-height: 3em;
-        flex: 3;
+        flex: 5;
       }
 
       .cp-eval {
-        font-size: 2em;
-        flex: 1;
+        @include media.responsive-font(20, 40);
+        flex: 2;
       }
 
       .copy {
+        @include media.responsive-font(10, 20);
         padding-right: 1em;
         flex: 1;
       }

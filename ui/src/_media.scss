@@ -1,4 +1,5 @@
 @use 'sass:map';
+@use 'sass:math';
 
 $breakpoints: (
     "sm": 576px,
@@ -19,4 +20,16 @@ $breakpoints: (
     @else {
         @warn "Unknown breakpoint: #{$breakpoint}.";
     }
+}
+
+$fluid-min-bp: 620;
+$fluid-max-bp: 1300;
+
+@mixin responsive-font($min-size, $max-size) {
+    $slope: math.div($max-size - $min-size, $fluid-max-bp - $fluid-min-bp);
+    $intercept: $min-size - $slope * $fluid-min-bp;
+
+    font-size: clamp(#{math.div($min-size, 16)}rem,
+        #{math.div($intercept, 16)}rem + #{$slope * 100}vw,
+        #{math.div($max-size, 16)}rem);
 }
