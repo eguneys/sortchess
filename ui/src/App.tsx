@@ -25,7 +25,7 @@ export default function App() {
                   </div>
 
 
-                  <h1 class='flex-col-center'>Loading...</h1>
+                  <h1 class='text-grey flex-col-center'>Loading...</h1>
                 </div>
               </main>
             }>{props.children}</Loading>
