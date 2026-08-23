@@ -35,11 +35,13 @@ export function NavigationDropdown() {
         })
     }
 
-    const closeTo = (path: string) => {
+    const closeTo = (path?: string) => {
         setStore(store => {
             store.revealed_anim = false
             store.revealed = false
-            store.futurePathname = path
+            if (path) {
+                store.futurePathname = path
+            }
         })
     }
 
@@ -49,7 +51,7 @@ export function NavigationDropdown() {
             if (e.target === activeRef || navRef.contains(e.target as HTMLElement)) {
                 return
             }
-            close()
+            closeTo()
         }
 
         document.addEventListener('click', clickOutsideHandler)
