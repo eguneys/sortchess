@@ -17,10 +17,41 @@
       }
     }
 
+    .wager-stack-group {
+      @include cl.flex-row;
+      align-items: flex-end;
+      justify-content: space-around;
+      flex: 3;
+    }
+
+    .wager-round-result {
+      @include cl.flex-row;
+      flex: 7;
+      justify-content: space-around;
+      align-items: center;
+
+      .complete-text {
+        font-weight: bold;
+      }
+
+      .wager-stats {
+        display: grid;
+
+        grid-template-columns: 1fr 1fr;
+
+        gap: core.$space-2;
+        column-gap: core.$space-4;
+
+        .score,
+        .accuracy {
+          font-size: 1.2em;
+        }
+      }
+    }
+
     .wager-stack {
       @include cl.flex-col;
       align-items: center;
-      flex: 3;
     }
 
     .wager-button-group {

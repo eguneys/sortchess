@@ -8,6 +8,25 @@
   text-align: center;
 }
 
+.text-md {
+  font-size: 1.25em;
+}
+
+
+
+.text-lg {
+  font-size: 1.4em;
+}
+
+.text-nowrap {
+  white-space: nowrap;
+}
+
+.grid-col-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
 .flex-col {
   display: flex;
   flex-flow: column;

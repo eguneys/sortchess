@@ -22,7 +22,7 @@ export default function About() {
                 <p>
                     Happy Sorting and Enjoy!
                 </p>
-                <a href={Router.paths()}>Back To Home</a>
+                <a class='text-md' href={Router.paths()}>Back To Home</a>
             </div>
             <Footer />
         </main>
