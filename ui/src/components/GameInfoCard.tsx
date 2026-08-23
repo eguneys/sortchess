@@ -70,7 +70,7 @@ export function NavigationDropdown() {
         <div ref={navRef} class='navigation-dropdown'>
             <Show when={store.revealed} fallback={
                 <>
-                    Mode: <a ref={activeRef} onClick={() => reveal()}>{TitlesByPathname[futureLocationPathname()]}<span class='hint-icon'>...</span></a>
+                    Select Mode: <a ref={activeRef} onClick={() => reveal()}>{TitlesByPathname[futureLocationPathname()]}<span class='hint-icon'></span></a>
                 </>
             }>
                 <nav class={{ reveal: store.revealed_anim }}>
