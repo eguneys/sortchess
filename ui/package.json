@@ -20,7 +20,8 @@
     "sass": "^1.83.0",
     "typescript": "^5.9.2",
     "vite": "^8.1.5",
-    "vitest": "^4.0.0"
+    "vitest": "^4.0.0",
+    "wrangler": "^4.125.0"
   },
   "dependencies": {
     "@lichess-org/chessground": "^10.1.1",
