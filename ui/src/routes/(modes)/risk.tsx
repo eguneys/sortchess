@@ -211,10 +211,10 @@ export default function Risk() {
                         <span class='complete-text'>Run Complete!</span>
 
                         <div class='wager-stats'>
-                            <span class='text-nowrap score'>Score: ${stackChips()}</span>
+                            <span class='text-nowrap score'>Score: ${stackChips().toFixed(1)}</span>
                             <span class='text-nowrap accuracy'>Accuracy: {runAccuracy(history()).toFixed(1)}%</span>
-                            <span class='text-nowrap'>Daily Best: ${dailyBestStackChips()}</span>
-                            <span class='text-nowrap'>Overall Best: ${overallBestStackChips()}</span>
+                            <span class='text-nowrap'>Daily Best: ${dailyBestStackChips().toFixed(1)}</span>
+                            <span class='text-nowrap'>Overall Best: ${overallBestStackChips().toFixed(1)}</span>
                         </div>
 
                     </div>

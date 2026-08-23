@@ -2,7 +2,7 @@ import { opposite } from "chessops"
 
 export type FenEval = { fen: string, cp_eval: number }
 export const Advantages = ['winning', 'big_advantage', 'slight_advantage', 'equal']
-export type Advantage = typeof Advantages[number]
+export type Advantage = 'winning' | 'big_advantage' | 'slight_advantage' | 'equal'
 
 export type Color = 'white' | 'black'
 
@@ -33,7 +33,7 @@ export const PuzzlePatterns: Record<Difficulty, PuzzlePattern[]> =
 {
     hard: [
         ['equal', 'equal', 'slight_advantage'],
-        ['sligh-advantage', 'slight-advantage', 'equal'],
+        ['slight_advantage', 'slight_advantage', 'equal'],
         ['slight_advantage', 'slight_advantage', 'big_advantage'],
     ],
     normal: [
@@ -44,9 +44,9 @@ export const PuzzlePatterns: Record<Difficulty, PuzzlePattern[]> =
         ['equal', 'big_advantage', 'winning'],
         ['equal', 'slight_advantage', 'winning'],
         ['winning', 'winning', 'equal'],
-        ['winning', 'winning', 'slight-advantage'],
-        ['big-advantage', 'big-advantage', 'equal'],
-        ['big-advantage', 'big-advantage', 'slight-advantage'],
+        ['winning', 'winning', 'slight_advantage'],
+        ['big_advantage', 'big_advantage', 'equal'],
+        ['big_advantage', 'big_advantage', 'slight_advantage'],
     ]
 }
 
