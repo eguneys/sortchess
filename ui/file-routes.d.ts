@@ -75,6 +75,12 @@ declare module "virtual:file-routes" {
       $$route?: undefined;
     },
     {
+      path: "/(modes)/risk";
+      page: true;
+      $component: FileRouteLazyRef<typeof import("./src/routes/(modes)/risk")>;
+      $$route?: undefined;
+    },
+    {
       path: "/(modes)/story";
       page: true;
       $component: FileRouteLazyRef<typeof import("./src/routes/(modes)/story")>;
@@ -85,12 +91,6 @@ declare module "virtual:file-routes" {
       page: true;
       $component: FileRouteLazyRef<typeof import("./src/routes/users/[id]")>;
       $$route: FileRouteEagerRef<typeof import("./src/routes/users/[id]")>;
-    },
-    {
-      path: "/(modes)/risk";
-      page: true;
-      $component: FileRouteLazyRef<typeof import("./src/routes/(modes)/risk")>;
-      $$route?: undefined;
     }
   ];
   export default routes;
