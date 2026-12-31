@@ -200,7 +200,7 @@ export default function Risk() {
                 <div class='info-and-hint'>
                     <Show when={!hintRevealed()}>
                         <p class='basic-info'>
-                            <small>Rank positions by how much white is better</small>
+                            <strong><small>Rank positions by how much white is better</small></strong>
                             <small>Always white to move</small>
                         </p>
                     </Show>
@@ -221,7 +221,7 @@ export default function Risk() {
                 }>
                     <div class='wager-stack-group'>
                         <div class='round'>
-                            <span class='text-lg'> {nbPuzzlesLeft()}</span> <small>puzzles left</small>
+                            <span class='text-lg text-blue text-bold'> {nbPuzzlesLeft()}</span> <span>puzzles left</span>
                         </div>
                         <div class='wager-stack'>
                             Your Stack <span class={['stack-chips', { flash: showFloatFeedback(), lose: showFloatFeedback() && deductFloatFeedback() < 0, win: showFloatFeedback() && deductFloatFeedback() > 0 }]}>{stackChips().toFixed(1)}$</span>

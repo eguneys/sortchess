@@ -67,6 +67,18 @@
     }
   }
 
+  .rankings {
+    a {
+      text-decoration: none;
+      text-align: right;
+
+      &:hover {
+        color: core.$neutral-300;
+        text-decoration: underline;
+      }
+    }
+  }
+
   .hints {
     @include cl.flex-row;
     gap: core.$space-2;

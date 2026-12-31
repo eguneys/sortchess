@@ -4,6 +4,10 @@
 
 .risk-wrapper {
   .actions {
+
+    border-bottom: 2px solid core.$color-border;
+
+    align-items: stretch;
     padding: core.$space-2;
     flex: 0 0 4em;
 
@@ -16,13 +20,32 @@
       small {
         display: block;
       }
+
+      .give-hint {
+
+        $hint: #b4b412;
+        $bg: #050500;
+
+        background: $hint;
+        color: $bg;
+        font-weight: bold;
+        border-radius: core.$space-1;
+      }
+
+
+      border-right: 2px solid core.$color-border;
+      padding-right: core.$space-2;
     }
+
 
     .wager-stack-group {
       @include cl.flex-row;
       align-items: flex-end;
       justify-content: space-around;
       flex: 3;
+
+      border-right: 2px solid core.$color-border;
+      padding-right: core.$space-2;
     }
 
     .wager-round-result {
@@ -70,7 +93,36 @@
         text-transform: none;
         flex: 1;
         padding: core.$space-2;
+
+        border-radius: core.$radius;
+
+        &:nth-child(1) {
+          background: core.$accent-400;
+
+          &:hover {
+            background: core.$accent-500;
+          }
+        }
+
+        &:nth-child(2) {
+          background: core.$green-800;
+
+          &:hover {
+            background: core.$green-900;
+          }
+        }
+
+        &:nth-child(3) {
+          background: core.$accent-700;
+
+          &:hover {
+            background: core.$accent-800;
+          }
+        }
+
+
       }
+
     }
 
     .next-button {
@@ -91,6 +143,10 @@
     position: relative;
 
     .stack-chips {
+
+      background: core.$accent-500;
+      padding: core.$space-1 core.$space-2;
+      border-radius: core.$radius;
 
       &.flash {
         animation: .3s ease flash infinite;
