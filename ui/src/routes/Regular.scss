@@ -26,7 +26,9 @@
     }
 
     .rank {
+
       .index {
+        font-weight: bold;
         @include media.responsive-font(12, 38);
       }
 
@@ -72,8 +74,9 @@
       text-decoration: none;
       text-align: right;
 
+      color: #283893;
+
       &:hover {
-        color: core.$neutral-300;
         text-decoration: underline;
       }
     }

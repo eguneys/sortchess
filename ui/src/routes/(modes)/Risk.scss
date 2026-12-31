@@ -3,6 +3,13 @@
 @use "../../cl.scss";
 
 .risk-wrapper {
+
+  .info {
+    background: linear-gradient(core.$accent-400, core.$accent-300);
+    padding: core.$space-2;
+  }
+
+
   .actions {
 
     border-bottom: 2px solid core.$color-border;
@@ -174,6 +181,7 @@
     }
 
     .float-feedback {
+
       border-radius: core.$space-1;
       padding: core.$space-1;
       line-height: 1em;
